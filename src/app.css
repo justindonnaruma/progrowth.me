@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+
+@plugin 'flowbite/plugin';
+
+@source "../node_modules/flowbite-svelte/dist";
+
+/* Custom Pro Growth Maine theme colors */
+@theme {
+  --color-pine-50: #f0fdf4;
+  --color-pine-100: #dcfce7;
+  --color-pine-200: #bbf7d0;
+  --color-pine-300: #86efac;
+  --color-pine-400: #4ade80;
+  --color-pine-500: #22c55e;
+  --color-pine-600: #16a34a;
+  --color-pine-700: #15803d;
+  --color-pine-800: #166534;
+  --color-pine-900: #14532d;
+  --color-pine-950: #052e16;
+
+  --color-maine-blue-50: #eff6ff;
+  --color-maine-blue-100: #dbeafe;
+  --color-maine-blue-200: #bfdbfe;
+  --color-maine-blue-300: #93c5fd;
+  --color-maine-blue-400: #60a5fa;
+  --color-maine-blue-500: #3b82f6;
+  --color-maine-blue-600: #2563eb;
+  --color-maine-blue-700: #1d4ed8;
+  --color-maine-blue-800: #1e40af;
+  --color-maine-blue-900: #1e3a8a;
+}
+
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Chart container styles */
+.chart-container {
+  min-height: 300px;
+  width: 100%;
+}
+
+/* Score indicators */
+.score-excellent {
+  @apply bg-green-100 text-green-800;
+}
+
+.score-good {
+  @apply bg-blue-100 text-blue-800;
+}
+
+.score-moderate {
+  @apply bg-yellow-100 text-yellow-800;
+}
+
+.score-poor {
+  @apply bg-red-100 text-red-800;
+}
